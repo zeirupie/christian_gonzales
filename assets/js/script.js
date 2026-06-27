@@ -14,8 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentIndex = 0;
 
     const savedTheme = localStorage.getItem('theme');
-    const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-    const initialTheme = savedTheme || (prefersLight ? 'light' : 'dark');
+    const initialTheme = savedTheme || 'dark';
 
     function applyTheme(theme) {
         document.body.classList.toggle('light-mode', theme === 'light');
