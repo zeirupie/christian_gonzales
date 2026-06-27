@@ -52,8 +52,8 @@ header {
     border-bottom: 1px solid var(--header-border);
     height: 60px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 16px;
     padding: 0 50px;
     position: sticky;
     top: 0;
@@ -71,6 +71,8 @@ header h3 {
     display: flex;
     align-items: center;
     gap: 10px;
+    margin-left: auto;
+    z-index: 101;
 }
 
 .theme-toggle {
@@ -112,6 +114,7 @@ header h3 {
 .site-nav {
     display: flex;
     align-items: center;
+    margin-left: 8px;
 }
 
 header nav ul {
@@ -726,6 +729,10 @@ body.light-mode .logo-item span {
     header {
         padding: 0 20px;
         position: sticky;
+    }
+
+    .header-actions {
+        margin-left: auto;
     }
 
     .menu-toggle {
