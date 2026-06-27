@@ -1,0 +1,248 @@
+/* --- Full-Width Hero Section --- */
+.hero-section {
+    width: 100%;
+    height: 90vh; /* Full viewport height for immersive experience */
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    -color:rgba(15, 23, 42, 0.95);
+    overflow: hidden;
+    background-image: url('../images/wallpaper.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3)
+    
+}
+
+/* --- Centered Content Container --- */
+.hero-container {
+   display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 5%; 
+    box-sizing: border-box;
+} 
+
+/* --- Content Block (Left Side) --- */
+.hero-content {
+    flex: 1.2;
+    max-width: 650px;
+    padding-left: 100px;
+}
+
+/* Visual "Status" Badge */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: rgba(37, 99, 235, 0.08); /* Soft blue tint */
+    border: 1px solid rgba(37, 99, 235, 0.15);
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Green pulse dot inside badge */
+.hero-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+
+/* Typography Hierarchy */
+.hero-title {
+    font-size: 3.5rem; /* Restored classic desktop scale */
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0 0 12px 0;
+    color: #ffffff; 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Linear Gradient Accent on Name */
+.hero-title span {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #eeeef0; /* Slate grey for clean contrast split */
+    margin: 0 0 28px 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Interactive Call to Action Buttons */
+.hero-cta-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+}
+
+.btn-primary2 {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary2:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #ffffff;
+    color: #374151;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid #d1d5db;
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-secondary:hover {
+    background-color: #f9fafb;
+    border-color: #9ca3af;
+    color: #111827;
+    transform: translateY(-2px);
+}
+
+
+/* --- Image Showcase Layout (Right Side) --- */
+.hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    position: relative;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    margin-top: 50px;
+    filter: drop-shadow(0px 8px 12px rgba(0, 0, 0, 0.5));
+}
+
+@keyframes rotateFrame {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+
+/* --- Precise Responsive Design Breakpoints --- */
+@media (max-width: 1024px) {
+    .hero-section {
+        height: auto;
+        min-height: auto;
+        padding: 72px 24px;
+        align-items: center;
+    }
+
+    .hero-container {
+        justify-content: center;
+        text-align: center;
+        gap: 24px;
+        padding: 0;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-image-container {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 56px 0;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        padding: 0 20px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        align-items: center;
+    }
+    
+    .hero-title {
+        font-size: 2.3rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.15rem;
+    }
+    
+    .hero-cta-group {
+        justify-content: center;
+    }
+    
+}

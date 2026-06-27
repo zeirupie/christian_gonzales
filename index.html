@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Gonzales | Portfolio</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/enhanceHero.css">
+    <script src="./assets/js/script.js" defer></script>
+
+    <style>
+        .tech-stack-section {
+            width: 100%;
+            padding: 60px 0;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .marquee-container {
+            position: relative;
+            width: 100%;
+            display: flex;
+            user-select: none;
+            overflow: visible;
+            /* Creates a smooth fading edge on both sides of the carousel */
+            -webkit-mask-image: linear-gradient(to right, transparent, white 15%, white 85%, transparent);
+            mask-image: linear-gradient(to right, transparent, white 15%, white 85%, transparent);
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 60px;
+            white-space: nowrap;
+            animation: scrollMarquee 30s linear infinite;
+            overflow: visible;
+            padding: 30px 0; 
+        }
+
+        /* Hover behavior to freeze ticker for UX interaction */
+        .marquee-container:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        .logo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 100px;
+            height: 100px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-item:hover {
+            transform: scale(1.12);
+        }
+
+        .logo-item img {
+            max-height: 80%;
+            max-width: 100%;
+            object-fit: contain;
+            filter: grayscale(20%) contrast(100%);
+        }
+
+        .logo-item span {
+            font-size: 0.75rem;
+            margin-top: 6px;
+            color: #666;
+            font-family: sans-serif;
+            font-weight: 500;
+        }
+
+        @keyframes scrollMarquee {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(-50% - 30px)); /* Accounts for half track width + gaps */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h3>Christian Gonzales</h3>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light mode" aria-pressed="false">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Portfolio</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section" id="home">
+    
+        <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+            <h1 class="hero-title">Hi, I'm <span>Christian Gonzales</span></h1>
+            <h2 class="hero-subtitle">Web Developer</h2>
+            
+            <div class="hero-cta-group">
+                <a href="#projects" class="btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn-secondary">Let's Connect</a>
+            </div>
+        </div>
+
+        <div class="hero-image-container" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+            <div class="profile-wrapper">
+                <img src="./assets/images/pngProf.png" alt="Christian Gonzales Profile Picture" class="profile-pic">
+            </div>
+        </div>
+
+    </section>
+
+    <div class="content-wrapper">
+
+        <section class="tech-stack-section" data-aos="fade-up" data-aos-duration="1000">
+            <h1>Tech Stacks and Tools</h1>
+            <div class="marquee-container" style="margin-top: 24px;">
+                <div class="marquee-track">
+                    
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=t5K2CR8feVdX&format=png&color=000000" alt="React">
+                        <span>React</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=yUdJlcKanVbh&format=png&color=000000" alt="Next.js">
+                        <span>Next.js</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=4PiNHtUJVbLs&format=png&color=000000" alt="Tailwind">
+                        <span>Tailwind</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000" alt="HTML5">
+                        <span>HTML5</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000" alt="CSS3">
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=t5K2CR8feVdX&format=png&color=000000" alt="React">
+                        <span>React</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=yUdJlcKanVbh&format=png&color=000000" alt="Next.js">
+                        <span>Next.js</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=4PiNHtUJVbLs&format=png&color=000000" alt="Tailwind">
+                        <span>Tailwind</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000" alt="HTML5">
+                        <span>HTML5</span>
+                    </div>
+                    <div class="logo-item">
+                        <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000" alt="CSS3">
+                        <span>CSS3</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        
+        <div class="breakerLine" style="padding-top: 0;margin-top: 0;"></div>
+
+        <section class="about-section" id="about">
+            <div class="about-text" data-aos="fade-right" data-aos-duration="1000">
+                <h1>About me</h1>
+                <p style="text-align: justify;">Hi, I'm Christian Gonzales! I am a Computer Science graduate with internship experience, and I'm really interested in both front-end web development and administrative work. On the tech side, I enjoy using modern web tools to build clean, easy-to-use, and responsive websites. At the same time, I look forward to administrative tasks because I like staying organized, being precise, and managing daily workflows efficiently. I look forward to using these skills while continuing to grow, improve, and gain even more skills in the future.</p>
+            
+                <a style="margin-top: 20px;" class="btn-primary2" href="./assets/documents/gonzalesResume2026.pdf" download="gonzalesResume2026.pdf" class="download-btn">
+                <i class="fa-solid fa-cloud-arrow-down" style="margin-right: 12px;"></i>Download Resume
+                </a>
+            </div>
+
+            <div class="cont-multiImg" data-aos="fade-left" data-aos-duration="1000">
+                <div class="slider-wrapper">
+                    <button class="slider-btn btn-left" style="display: none;" id="prevBtn">&#10094;</button>
+                    
+                    <div class="image-track" id="imageTrack">
+                        <img src="./assets/images/carrousel1.jpg" alt="Creative Portrait Visual Space">
+                        <img src="./assets/images/carrousel2.jpg" alt="Anime Style Digital Art Space">
+                    </div>
+
+                    <button class="slider-btn btn-right" id="nextBtn">&#10095;</button>
+                </div>
+                
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <div class="breakerLine"></div>
+
+        <section class="projects-section" id="projects">
+            <h1 data-aos="fade-up" data-aos-duration="800">Technical Showcase</h1>
+            
+            <div class="filter-container" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                <button class="filter-btn active-filter" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="webdev">Web Dev</button>
+                <button class="filter-btn" data-filter="graphics">Graphic Design</button>
+            </div>
+
+            <!-- Portfolio Grid web devs project-->
+            
+            <div class="projects-grid" id="portfolioGrid">
+                
+
+                <div class="project-card" data-category="webdev" data-id="proj2" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
+                    <div class="project-img-container">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=500&q=80" alt="UI Showcase">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-info">
+                            <h3>Soon Cooming...</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque earum ipsam inventore animi veritatis minima laboriosam minus similique doloremque quaerat.</p>
+                        </div>
+                        <div>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="view-action">View Full Details &rarr;</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- graphic designs-->
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/logo1.jpg">
+                    </div>
+    
+                </div>
+
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/logo2.jpg">
+                    </div>
+    
+                </div>
+
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/logo3.jpg">
+                    </div>
+    
+                </div>
+
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/logo4.jpg">
+                    </div>
+    
+                </div>
+
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/logo5.jpg">
+                    </div>
+    
+                </div>
+
+                <div class="project-card no-caption graphicsCard" data-category="graphics" data-id="proj4" data-aos="zoom-in" data-aos-duration="800">
+                    <div class="project-img-container">
+                        <img src="./assets/images/graphics/mockup1.jpg">
+                    </div>
+    
+                </div>
+
+            </div>
+
+            <div class="projects-toggle-container">
+                <button id="toggleProjectsBtn">View More Items</button>
+            </div>
+        </section>
+
+        <div class="breakerLine"></div>
+
+        <section class="education-section" id="education">
+            <h1 data-aos="fade-up" data-aos-duration="800">Education</h1>
+            <div class="timeline">
+                
+                <div class="education-card" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="edu-header">
+                        <div class="edu-title">
+                            <h3>Bachelor of Science in Computer Science</h3>
+                            <p>Negros Oriental State University</p>
+                        </div>
+                        <span class="edu-date">2022 - 2026</span>
+                    </div>
+                </div>
+
+                <div class="education-card" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="edu-header">
+                        <div class="edu-title">
+                            <h3>Senior High School</h3>
+                            <p>Diaz College</p>
+                            <p style="color:rgb(136, 129, 129);">Science and Technology Engineering Mathematics (STEM)</p>
+                        </div>
+                        <span class="edu-date">2020 - 2022</span>
+                    </div>
+                </div>
+
+                <div class="education-card" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="edu-header">
+                        <div class="edu-title">
+                            <h3>Junior High School</h3>
+                            <p>Tanjay National High School (Opao)</p>
+                            <p style="color:rgb(136, 129, 129);">Grade 10</p>
+                        </div>
+                        <span class="edu-date">2019 - 2020</span>
+                    </div>
+                </div>
+
+                <div class="education-card" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="edu-header">
+                        <div class="edu-title">
+                            <h3>Junior High School</h3>
+                            <p>San Francisco High School, Quezon City </p>
+                            <p style="color:rgb(136, 129, 129);">Special Program in the Arts: Visual Arts, Grade 7 - 9 </p>
+                        </div>
+                        <span class="edu-date">2016 - 2019</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="breakerLine"></div>
+
+        <section class="contact-section" id="contact" data-aos="fade-up" data-aos-duration="1000">
+            <h1>Get In Touch</h1>
+            <p class="contact-subtitle">Let's connect!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-box" data-aos="flip-left" data-aos-duration="800" data-aos-delay="200">
+                    <div class="contact-icon">&#9993;</div>
+                    <h3>Direct Email</h3>
+                    <p><a>christiangonzales829@gmail.com</a></p>
+                </div>
+                
+                <div class="contact-box" data-aos="flip-right" data-aos-duration="800" data-aos-delay="400">
+                    <div class="contact-icon">&#10010;</div>
+                    <h3>Professional Networks</h3>
+                    <p>Find me online via my active profiles</p>
+                    <div class="contact-social-links">
+                        <a href="https://www.facebook.com/christian.gonzales.298870/" target="_blank">Facebook</a>
+                        <span>&bull;</span>
+                        <a href="https://www.linkedin.com/in/christian-gonzales-33616b34a/" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalCloseBtn">&times;</span>
+            <img src="" alt="Presentation Workspace Display" class="modal-img" id="modalImage">
+            <div class="modal-body">
+                <h3 id="modalTitle">Project Title</h3>
+                <p id="modalDescription">Detailed showcase metadata dynamically loaded.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 120
+        });
+    </script>
+</body>
+</html>
